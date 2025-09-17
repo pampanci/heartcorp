@@ -1,0 +1,48 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  text-align: center;
+  color: #333;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+.contenido {
+  max-width: 600px;
+  padding: 20px;
+}
+
+h1 {
+  margin-bottom: 20px;
+}
+
+/* Fondos temáticos */
+.alimentacion-fondo {
+  background: linear-gradient(to bottom right, #e0f8e0, #a5e6a3);
+}
+
+.ejercicio-fondo {
+  background: linear-gradient(to bottom right, #d0ebff, #90c9f9);
+}
+
+.prevencion-fondo {
+  background: linear-gradient(to bottom right, #ffe0e0, #ffb3b3);
+}
+
+/* Botón volver */
+.volver {
+  display: inline-block;
+  margin-top: 20px;
+  padding: 10px 20px;
+  background: #ff4d4d;
+  color: white;
+  text-decoration: none;
+  border-radius: 8px;
+  transition: background 0.3s;
+}
+
+.volver:hover {
+  background: #cc0000;
+}

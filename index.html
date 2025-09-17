@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Corazón Interactivo</title>
+    <link rel="stylesheet" href="styles.css">
+    <script>
+        let contador = 0;
+        function contarClick() {
+            contador++;
+            if (contador === 10) {
+                window.location.href = "seccion.html"; 
+            }
+        }
+    </script>
+</head>
+<body>
+    <div class="contenedor">
+        <h1 class="mensaje">Haz clic en el corazón ❤️</h1>
+        <div class="corazon" onclick="contarClick()"></div>
+    </div>
+</body>
+</html>

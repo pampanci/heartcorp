@@ -1,0 +1,56 @@
+body {
+    margin: 0;
+    background-color: black;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: Arial, sans-serif;
+    color: white;
+}
+
+.contenedor {
+    text-align: center;
+    position: relative;
+}
+
+.mensaje {
+    margin-bottom: 40px; /* 🔥 antes estaba en 20px, ahora hay más espacio */
+    font-size: 24px;
+    color: white;
+}
+
+.corazon {
+    width: 100px;
+    height: 100px;
+    background-color: red;
+    position: relative;
+    transform: rotate(-45deg);
+    cursor: pointer;
+    transition: transform 0.2s ease;
+    margin: 0 auto;
+}
+
+.corazon::before,
+.corazon::after {
+    content: "";
+    width: 100px;
+    height: 100px;
+    background-color: red;
+    border-radius: 50%;
+    position: absolute;
+}
+
+.corazon::before {
+    top: -50px;
+    left: 0;
+}
+
+.corazon::after {
+    left: 50px;
+    top: 0;
+}
+
+.corazon:active {
+    transform: scale(1.2) rotate(-45deg);
+}
